@@ -29,6 +29,8 @@ export default {
 				playfair: ['var(--font-playfair)', 'serif'],
 				cormorant: ['var(--font-cormorant)', 'serif'],
 				garet: ['var(--font-garet)', 'var(--font-manrope)', 'sans-serif'],
+				poppins: ['var(--font-poppins)', 'system-ui', 'sans-serif'],
+				signature: ['var(--font-signature)', 'cursive'],
 			},
 			colors: {
 				border: 'hsl(var(--border))',

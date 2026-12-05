@@ -3,14 +3,8 @@
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Store, Truck, Clock } from 'lucide-react';
-import { Great_Vibes } from 'next/font/google';
 import { SITE_NAME } from '@/lib/branding';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
-
-const signatureFont = Great_Vibes({
-  subsets: ['latin'],
-  weight: '400',
-});
 
 const iconClass = 'h-12 w-12 text-vanilla stroke-[1.25] md:h-14 md:w-14';
 
@@ -104,7 +98,7 @@ const AboutHomeSection = () => {
               in the Indian Ocean. At {SITE_NAME}, we select only the finest lots, roast in small batches, and deliver
               every bag at peak freshness.
             </p>
-            <p className={`${signatureFont.className} mb-8 text-5xl text-cream md:mb-10 md:text-6xl lg:text-7xl`}>
+            <p className="mb-8 font-signature text-5xl text-cream md:mb-10 md:text-6xl lg:text-7xl">
               {SITE_NAME}
             </p>
             <Link href="/about" className="btn-editorial-dark inline-flex">

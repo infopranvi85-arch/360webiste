@@ -4,6 +4,14 @@
 
 @layer base {
   :root {
+    /* Loaded via Google Fonts stylesheet in app/layout.tsx (avoids next/font build flake) */
+    --font-playfair: 'Playfair Display', Georgia, serif;
+    --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+    --font-manrope: 'Manrope', system-ui, sans-serif;
+    --font-garet: 'Manrope', system-ui, sans-serif;
+    --font-poppins: 'Poppins', system-ui, sans-serif;
+    --font-signature: 'Great Vibes', cursive;
+
     /* Coconut Variant palette */
     --color-espresso: 30 73% 16%;
     --color-vanilla: 28 38% 75%;

@@ -4,15 +4,9 @@ import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowUpRight, Calendar, Loader2 } from 'lucide-react';
-import { Playfair_Display } from 'next/font/google';
 import { BlogData } from '@/lib/types';
 import { SITE_NAME } from '@/lib/branding';
 import { getReadTime, formatBlogDate } from '@/data/homeBlogsData';
-
-const playfair = Playfair_Display({
-  subsets: ['latin'],
-  weight: ['400', '500'],
-});
 
 function BlogCard({ blog }: { blog: BlogData }) {
   const href = blog._id.startsWith('seed-') ? '/blogs' : `/blogs/${blog.slug}`;
@@ -43,7 +37,7 @@ function BlogCard({ blog }: { blog: BlogData }) {
           </div>
 
           <h3
-            className={`${playfair.className} mb-3 text-2xl font-normal leading-snug text-hazelnut transition-colors group-hover:text-hazelnut md:text-[1.65rem]`}
+            className="font-playfair mb-3 text-2xl font-normal leading-snug text-hazelnut transition-colors group-hover:text-hazelnut md:text-[1.65rem]"
           >
             {blog.title}
           </h3>

@@ -11,7 +11,6 @@ import {
 import Image from 'next/image';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { Playfair_Display } from 'next/font/google';
 import { useInquiryForm } from '@/contexts/InquiryFormContext';
 import { useCategoryLabels } from '@/contexts/CategoryLabelsContext';
 import {
@@ -22,11 +21,6 @@ import {
 } from '@/data/newArrivalsData';
 import { getGroupPageHref } from '@/lib/packageExperienceCategories';
 import { isCustomGroup } from '@/lib/categoryCatalog';
-
-const playfair = Playfair_Display({
-  subsets: ['latin'],
-  weight: ['400', '500'],
-});
 
 const generateSlug = (title: string, id: string) =>
   `${(title || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '')}-${id}`;
@@ -158,7 +152,7 @@ function ProductCard({
 
         <button type="button" onClick={onView} className="mt-4 w-full px-2">
           <h3
-            className={`${playfair.className} text-xl font-normal leading-snug text-espresso md:text-2xl`}
+            className="font-playfair text-xl font-normal leading-snug text-espresso md:text-2xl"
           >
             {product.title}
           </h3>
