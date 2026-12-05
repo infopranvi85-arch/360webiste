@@ -12,7 +12,7 @@ const ContactPage = () => {
     {
       icon: Phone,
       title: "Phone Numbers",
-      details: ["+237 6 83 57 76 76"],
+      details: ["+91 97972 61107"],
       description: "Call us anytime for immediate assistance"
     },
     {
@@ -97,7 +97,7 @@ const ContactPage = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button
                   className="bg-green-600 hover:bg-green-700 text-white hover-lift flex items-center gap-2"
-                  onClick={() => window.open('https://wa.me/237683577676', '_blank')}
+                  onClick={() => window.open('https://wa.me/919797261107', '_blank')}
                 >
                   <MessageCircle className="h-5 w-5" />
                   WhatsApp

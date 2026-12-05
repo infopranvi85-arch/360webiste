@@ -99,8 +99,8 @@ const ExploreWithUs = () => {
               <div className="flex flex-col">
                 <div className="flex items-center space-x-2">
                   <Phone className="h-5 w-5 text-hazelnut" />
-                  <a href="tel:+237683577676" className="text-gray-900 text-lg font-semibold hover:text-hazelnut transition-colors">
-                    +237 6 83 57 76 76
+                  <a href="tel:+919797261107" className="text-gray-900 text-lg font-semibold hover:text-hazelnut transition-colors">
+                    +91 97972 61107
                   </a>
                 </div>
                 <span className="text-xs text-gray-500 mt-1">CALL NOW</span>

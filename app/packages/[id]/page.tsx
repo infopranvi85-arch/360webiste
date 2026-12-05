@@ -3796,7 +3796,7 @@ Key Highlights`,
                       </div>
                       <div>
                         <p className="text-amber-600 text-[10px] font-bold uppercase tracking-widest mb-1">Assisted Booking</p>
-                        <p className="font-bold text-lg leading-tight">+237 6 83 57 76 76</p>
+                        <p className="font-bold text-lg leading-tight">+91 97972 61107</p>
                         <p className="text-gray-400 text-[10px] font-bold uppercase tracking-widest mt-1">24/7 Priority Support</p>
                       </div>
                     </div>

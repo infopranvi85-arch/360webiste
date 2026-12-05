@@ -25,10 +25,10 @@ export const DEFAULT_SERVICES_TEXT =
   'Single-origin beans, Signature blends, Espresso roasts, Whole bean & ground options, Wholesale & subscriptions';
 
 export const CONTACT_EMAIL = 'info@explore360.co.in';
-export const CONTACT_PHONE = '+91 877919 2482';
-export const CONTACT_PHONE_TEL = 'tel:+918779192482';
+export const CONTACT_PHONE = '+91 97972 61107';
+export const CONTACT_PHONE_TEL = 'tel:+919797261107';
 export const CONTACT_EMAIL_MAILTO = 'mailto:info@explore360.co.in';
-export const CONTACT_WHATSAPP = 'https://wa.me/918779192482';
+export const CONTACT_WHATSAPP = 'https://wa.me/919797261107';
 export const CONTACT_ADDRESS = 'Mumbai, Maharashtra, India';
 export const CONTACT_ADDRESS_LINE = 'Head Office — Mumbai, Maharashtra, India';
 export const CONTACT_MAP_SEARCH = 'https://www.google.com/maps/search/Mumbai,+Maharashtra,+India';

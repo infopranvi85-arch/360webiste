@@ -153,7 +153,7 @@ const ContactForm = () => {
     {
       icon: Phone,
       title: "Phone Numbers",
-      details: ["+237 6 83 57 76 76"],
+      details: ["+91 97972 61107"],
       description: "Available 24/7 for emergency support"
     },
     {
@@ -175,13 +175,13 @@ const ContactForm = () => {
       name: "Customer Support",
       role: "Tour Operations",
       email: "sales@skygovoyages.com",
-      phone: "+237 6 83 57 76 76"
+      phone: "+91 97972 61107"
     },
     {
       name: `${SITE_NAME} Team`,
       role: "Customer Relations",
       email: "sales@skygovoyages.com",
-      phone: "+237 6 83 57 76 76"
+      phone: "+91 97972 61107"
     }
   ];
 
@@ -619,7 +619,7 @@ const ContactForm = () => {
               Let&apos;s find the perfect coffee for you
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:+237683577676">
+              <a href="tel:+919797261107">
                 <Button size="lg" variant="secondary" className="bg-cream text-primary hover:bg-gray-100">
                   <Phone className="h-5 w-5 mr-2" />
                   Call Us Now

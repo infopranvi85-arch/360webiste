@@ -3147,7 +3147,7 @@ export default function DashboardPage() {
                         <Input 
                           value={siteSettings.whatsappUrl || ""}
                           onChange={(e) => setSiteSettings({...siteSettings, whatsappUrl: e.target.value})}
-                          placeholder="https://wa.me/237..."
+                          placeholder="https://wa.me/919797261107"
                           className="bg-cream border-gray-100 rounded-xl h-11 text-xs font-medium"
                         />
                         {siteSettings.whatsappUrl && (
